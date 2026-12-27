@@ -1,0 +1,12 @@
+{
+  "profile": "NMC",
+  "feed_kg_h": 1000,
+  "power_kw": 1250,
+  "target_c": 1500,
+  "tariff_inr_kwh": 8,
+  "flux_kg_h": 110,
+  "carbon_kg_h": 15,
+  "hybrid": true,
+  "route": "slag",
+  "fault": "none"
+}

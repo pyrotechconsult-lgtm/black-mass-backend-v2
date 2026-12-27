@@ -1,0 +1,4183 @@
+{
+ "model_revision": "bms-fp-2.0.0",
+ "constants": {
+  "r_mn": 0.000807,
+  "r_si": 0.00319,
+  "al_mn": 0.0277,
+  "al_si": 0.00698,
+  "k_sc": 0.000181,
+  "k_sm": 0.00029,
+  "r_fe": 0.128,
+  "r_p": 0.001,
+  "xp": 0.409,
+  "k_li": 0.0273,
+  "hot_dT": 109.0,
+  "lig_si": 6.73,
+  "lig_al": 8.03,
+  "lig_ca": 0.574,
+  "k_lif": 1.14,
+  "gv_phi": 0.191,
+  "nc_ref": 0.473,
+  "lg_p": -6.0,
+  "c_ent": 0.0015,
+  "gmn_cu": 0.0
+ },
+ "constants_v1": {
+  "r_mn": 0.00109,
+  "r_si": 0.00292,
+  "al_mn": 0.0336,
+  "al_si": 0.00766,
+  "k_sc": 0.000178,
+  "k_sm": 0.000274,
+  "r_fe": 0.171,
+  "r_p": 0.45,
+  "xp": 0.5,
+  "k_li": 0.03,
+  "hot_dT": 190.0,
+  "lig_si": 5.25,
+  "lig_al": 6.5,
+  "lig_ca": 0.0,
+  "k_lif": 0.45,
+  "gv_phi": 0.6,
+  "nc_ref": 0.35,
+  "lg_p": 0.0,
+  "c_ent": 0.0,
+  "gmn_cu": 0.0
+ },
+ "cases": [
+  {
+   "id": "A1",
+   "source": "Metals 10, 1069 (2020)",
+   "role": "calibration",
+   "observed": {
+    "slag_kg": 1.0156,
+    "metal_kg": 3.4626,
+    "SiO2": 56.2,
+    "Al2O3": 22.0,
+    "Li": 5.53,
+    "Li_slagging": 71.63607142857144,
+    "Mn_slagging": 62.70314400000001,
+    "Co_slag": 0.09,
+    "Ni_slag": 0.01,
+    "Cu_slag": 0.23
+   },
+   "predicted": {
+    "slag_kg": 0.9268,
+    "metal_kg": 3.8149,
+    "SiO2": 53.8685,
+    "Al2O3": 26.4166,
+    "Li": 6.1339,
+    "Li_slagging": 72.5144,
+    "Mn_slagging": 46.5441,
+    "Co_slag": 0.349,
+    "Ni_slag": 0.0405,
+    "Cu_slag": 1.2445
+   },
+   "predicted_v1": {
+    "slag_kg": 0.9192,
+    "metal_kg": 3.8124,
+    "SiO2": 53.8711,
+    "Al2O3": 26.6165,
+    "Li": 5.652,
+    "Li_slagging": 66.27,
+    "Mn_slagging": 46.7898,
+    "Co_slag": 0.3913,
+    "Ni_slag": 0.0457,
+    "Cu_slag": 1.3921
+   }
+  },
+  {
+   "id": "A2",
+   "source": "Metals 10, 1069 (2020)",
+   "role": "hold-out",
+   "observed": {
+    "slag_kg": 1.2468,
+    "metal_kg": 3.5119000000000002,
+    "SiO2": 53.4,
+    "Al2O3": 20.2,
+    "Li": 5.18,
+    "Li_slagging": 82.37785714285714,
+    "Mn_slagging": 76.29318816,
+    "Co_slag": 1.44,
+    "Ni_slag": 0.05,
+    "Cu_slag": 1.4
+   },
+   "predicted": {
+    "slag_kg": 0.8967,
+    "metal_kg": 3.6983,
+    "SiO2": 52.7512,
+    "Al2O3": 27.3159,
+    "Li": 6.2936,
+    "Li_slagging": 71.9851,
+    "Mn_slagging": 44.2939,
+    "Co_slag": 0.3161,
+    "Ni_slag": 0.0366,
+    "Cu_slag": 1.0688
+   },
+   "predicted_v1": {
+    "slag_kg": 0.8926,
+    "metal_kg": 3.6936,
+    "SiO2": 52.971,
+    "Al2O3": 27.4244,
+    "Li": 5.725,
+    "Li_slagging": 65.1777,
+    "Mn_slagging": 44.5012,
+    "Co_slag": 0.3675,
+    "Ni_slag": 0.043,
+    "Cu_slag": 1.2394
+   }
+  },
+  {
+   "id": "A3",
+   "source": "Metals 10, 1069 (2020)",
+   "role": "calibration",
+   "observed": {
+    "slag_kg": 0.9927,
+    "metal_kg": 3.08,
+    "SiO2": 49.7,
+    "Al2O3": 27.1,
+    "Li": 5.84,
+    "Li_slagging": 73.94602040816326,
+    "Mn_slagging": 46.03507272000001,
+    "Co_slag": 0.41,
+    "Ni_slag": 0.05,
+    "Cu_slag": 0.39
+   },
+   "predicted": {
+    "slag_kg": 0.8512,
+    "metal_kg": 3.4584,
+    "SiO2": 50.8563,
+    "Al2O3": 28.8113,
+    "Li": 6.5652,
+    "Li_slagging": 71.2751,
+    "Mn_slagging": 40.6664,
+    "Co_slag": 0.2696,
+    "Ni_slag": 0.0312,
+    "Cu_slag": 0.8168
+   },
+   "predicted_v1": {
+    "slag_kg": 0.8534,
+    "metal_kg": 3.4502,
+    "SiO2": 51.5144,
+    "Al2O3": 28.7166,
+    "Li": 5.8559,
+    "Li_slagging": 63.7416,
+    "Mn_slagging": 40.9866,
+    "Co_slag": 0.3351,
+    "Ni_slag": 0.0394,
+    "Cu_slag": 1.0108
+   }
+  },
+  {
+   "id": "A4",
+   "source": "Metals 10, 1069 (2020)",
+   "role": "calibration",
+   "observed": {
+    "slag_kg": 0.8511,
+    "metal_kg": 2.9583000000000004,
+    "SiO2": 46.5,
+    "Al2O3": 30.2,
+    "Li": 6.24,
+    "Li_slagging": 67.74061224489796,
+    "Mn_slagging": 19.61751456,
+    "Co_slag": 0.25,
+    "Ni_slag": 0.03,
+    "Cu_slag": 0.4
+   },
+   "predicted": {
+    "slag_kg": 0.8069,
+    "metal_kg": 3.0873,
+    "SiO2": 48.6977,
+    "Al2O3": 30.4566,
+    "Li": 6.8824,
+    "Li_slagging": 70.8383,
+    "Mn_slagging": 36.9047,
+    "Co_slag": 0.2301,
+    "Ni_slag": 0.0266,
+    "Cu_slag": 0.582
+   },
+   "predicted_v1": {
+    "slag_kg": 0.8179,
+    "metal_kg": 3.0751,
+    "SiO2": 49.9554,
+    "Al2O3": 30.0294,
+    "Li": 6.0314,
+    "Li_slagging": 62.9236,
+    "Mn_slagging": 37.5175,
+    "Co_slag": 0.3103,
+    "Ni_slag": 0.0366,
+    "Cu_slag": 0.7768
+   }
+  },
+  {
+   "id": "A5",
+   "source": "Metals 10, 1069 (2020)",
+   "role": "hold-out",
+   "observed": {
+    "slag_kg": 0.7422000000000001,
+    "metal_kg": 3.3938,
+    "SiO2": 43.1,
+    "Al2O3": 32.2,
+    "Li": 6.77,
+    "Li_slagging": 64.09048469387756,
+    "Mn_slagging": 43.17585216000002,
+    "Co_slag": 0.07,
+    "Ni_slag": 0.01,
+    "Cu_slag": 0.35
+   },
+   "predicted": {
+    "slag_kg": 0.5446,
+    "metal_kg": 3.7696,
+    "SiO2": 29.1666,
+    "Al2O3": 44.9518,
+    "Li": 9.4932,
+    "Li_slagging": 65.9385,
+    "Mn_slagging": 27.8224,
+    "Co_slag": 0.0357,
+    "Ni_slag": 0.003,
+    "Cu_slag": 0.1342
+   },
+   "predicted_v1": {
+    "slag_kg": 0.5323,
+    "metal_kg": 3.767,
+    "SiO2": 29.6984,
+    "Al2O3": 45.9472,
+    "Li": 8.2765,
+    "Li_slagging": 56.1893,
+    "Mn_slagging": 27.5995,
+    "Co_slag": 0.0311,
+    "Ni_slag": 0.0026,
+    "Cu_slag": 0.1156
+   }
+  },
+  {
+   "id": "A6",
+   "source": "Metals 10, 1069 (2020)",
+   "role": "hold-out",
+   "observed": {
+    "slag_kg": 0.714,
+    "metal_kg": 3.4014,
+    "SiO2": 41.8,
+    "Al2O3": 33.4,
+    "Li": 7.4,
+    "Li_slagging": 67.39285714285714,
+    "Mn_slagging": 13.714512000000001,
+    "Co_slag": 0.06,
+    "Ni_slag": 0.01,
+    "Cu_slag": 0.1
+   },
+   "predicted": {
+    "slag_kg": 0.567,
+    "metal_kg": 3.8648,
+    "SiO2": 31.5194,
+    "Al2O3": 43.1549,
+    "Li": 9.2295,
+    "Li_slagging": 66.7544,
+    "Mn_slagging": 30.0242,
+    "Co_slag": 0.0423,
+    "Ni_slag": 0.0037,
+    "Cu_slag": 0.1627
+   },
+   "predicted_v1": {
+    "slag_kg": 0.5524,
+    "metal_kg": 3.8636,
+    "SiO2": 31.6298,
+    "Al2O3": 44.2603,
+    "Li": 8.1701,
+    "Li_slagging": 57.5629,
+    "Mn_slagging": 29.9293,
+    "Co_slag": 0.0369,
+    "Ni_slag": 0.0032,
+    "Cu_slag": 0.1405
+   }
+  },
+  {
+   "id": "B-Ex3",
+   "source": "US 11,661,638 B2",
+   "role": "calibration",
+   "observed": {
+    "alloy_kg": 243.0,
+    "slag_kg": 189.0,
+    "alloy_Ni": 54.3,
+    "alloy_Co": 14.1,
+    "alloy_Cu": 25.0,
+    "alloy_Fe": 5.5,
+    "alloy_Mn": 1.1,
+    "slag_Ni": 0.2,
+    "slag_Co": 0.5,
+    "slag_Cu": 0.6,
+    "slag_Fe": 2.5,
+    "slag_SiO2": 12.7,
+    "slag_CaO": 22.8,
+    "slag_Al2O3": 25.1,
+    "slag_Li2O": 11.4,
+    "slag_MnO": 22.0,
+    "slag_MgO": 1.2
+   },
+   "predicted": {
+    "alloy_kg": 247.5266,
+    "slag_kg": 195.9995,
+    "alloy_Ni": 54.3224,
+    "alloy_Co": 14.2892,
+    "alloy_Cu": 25.3879,
+    "alloy_Fe": 5.8568,
+    "alloy_Mn": 0.1325,
+    "slag_Ni": 0.1562,
+    "slag_Co": 0.2553,
+    "slag_Cu": 0.0954,
+    "slag_Fe": 1.519,
+    "slag_SiO2": 13.7348,
+    "slag_CaO": 23.3561,
+    "slag_Al2O3": 24.881,
+    "slag_Li2O": 10.6078,
+    "slag_MnO": 22.808,
+    "slag_MgO": 2.058
+   },
+   "predicted_v1": {
+    "alloy_kg": 247.4832,
+    "slag_kg": 195.3937,
+    "alloy_Ni": 54.3557,
+    "alloy_Co": 14.3238,
+    "alloy_Cu": 25.3967,
+    "alloy_Fe": 5.7947,
+    "alloy_Mn": 0.1216,
+    "slag_Ni": 0.1259,
+    "slag_Co": 0.2153,
+    "slag_Cu": 0.0897,
+    "slag_Fe": 1.6036,
+    "slag_SiO2": 13.8096,
+    "slag_CaO": 23.4282,
+    "slag_Al2O3": 24.9579,
+    "slag_Li2O": 10.2588,
+    "slag_MnO": 22.8963,
+    "slag_MgO": 2.0562
+   }
+  },
+  {
+   "id": "B-Ex4",
+   "source": "US 11,661,638 B2",
+   "role": "calibration",
+   "observed": {
+    "alloy_kg": 241.0,
+    "slag_kg": 220.0,
+    "alloy_Ni": 54.6,
+    "alloy_Co": 14.1,
+    "alloy_Cu": 25.2,
+    "alloy_Fe": 5.5,
+    "alloy_Mn": 0.6,
+    "slag_Ni": 0.1,
+    "slag_Co": 0.4,
+    "slag_Cu": 0.5,
+    "slag_Fe": 2.1,
+    "slag_SiO2": 23.7,
+    "slag_CaO": 12.3,
+    "slag_Al2O3": 21.5,
+    "slag_Li2O": 9.8,
+    "slag_MnO": 19.7,
+    "slag_MgO": 9.0
+   },
+   "predicted": {
+    "alloy_kg": 252.2642,
+    "slag_kg": 213.2502,
+    "alloy_Ni": 53.2886,
+    "alloy_Co": 14.0363,
+    "alloy_Cu": 24.9642,
+    "alloy_Fe": 6.6049,
+    "alloy_Mn": 0.6838,
+    "slag_Ni": 0.1621,
+    "slag_Co": 0.217,
+    "slag_Cu": 0.026,
+    "slag_Fe": 0.3814,
+    "slag_SiO2": 24.9753,
+    "slag_CaO": 13.9799,
+    "slag_Al2O3": 22.8692,
+    "slag_Li2O": 9.8321,
+    "slag_MnO": 20.1178,
+    "slag_MgO": 7.2387
+   },
+   "predicted_v1": {
+    "alloy_kg": 252.4386,
+    "slag_kg": 212.8562,
+    "alloy_Ni": 53.2811,
+    "alloy_Co": 14.0652,
+    "alloy_Cu": 24.9509,
+    "alloy_Fe": 6.5994,
+    "alloy_Mn": 0.6346,
+    "slag_Ni": 0.127,
+    "slag_Co": 0.1715,
+    "slag_Cu": 0.021,
+    "slag_Fe": 0.3832,
+    "slag_SiO2": 24.9517,
+    "slag_CaO": 14.0056,
+    "slag_Al2O3": 22.9113,
+    "slag_Li2O": 9.5352,
+    "slag_MnO": 20.2295,
+    "slag_MgO": 7.4738
+   }
+  },
+  {
+   "id": "B-Ex5",
+   "source": "US 11,661,638 B2",
+   "role": "hold-out",
+   "observed": {
+    "alloy_kg": 164.0,
+    "slag_kg": 259.0,
+    "alloy_Ni": 32.8,
+    "alloy_Co": 32.9,
+    "alloy_Cu": 33.2,
+    "alloy_Fe": 0.4,
+    "alloy_Mn": 0.8,
+    "slag_Ni": 0.1,
+    "slag_Co": 1.2,
+    "slag_Cu": 0.9,
+    "slag_Fe": 0.2,
+    "slag_SiO2": 20.1,
+    "slag_CaO": 10.4,
+    "slag_Al2O3": 21.9,
+    "slag_Li2O": 18.2,
+    "slag_MnO": 23.7,
+    "slag_MgO": 2.8
+   },
+   "predicted": {
+    "alloy_kg": 182.9879,
+    "slag_kg": 242.6557,
+    "alloy_Ni": 30.2141,
+    "alloy_Co": 30.3366,
+    "alloy_Cu": 32.0788,
+    "alloy_Fe": 0.1296,
+    "alloy_Mn": 5.3086,
+    "slag_Ni": 0.1329,
+    "slag_Co": 1.0974,
+    "slag_Cu": 0.2213,
+    "slag_Fe": 0.1072,
+    "slag_SiO2": 19.7457,
+    "slag_CaO": 12.2802,
+    "slag_Al2O3": 23.9296,
+    "slag_Li2O": 19.0336,
+    "slag_MnO": 21.0235,
+    "slag_MgO": 2.0788
+   },
+   "predicted_v1": {
+    "alloy_kg": 187.4156,
+    "slag_kg": 236.0773,
+    "alloy_Ni": 29.5247,
+    "alloy_Co": 29.8001,
+    "alloy_Cu": 31.3302,
+    "alloy_Fe": 0.1306,
+    "alloy_Mn": 7.2983,
+    "slag_Ni": 0.1171,
+    "slag_Co": 0.9847,
+    "slag_Cu": 0.2199,
+    "slag_Fe": 0.107,
+    "slag_SiO2": 20.2531,
+    "slag_CaO": 12.6223,
+    "slag_Al2O3": 24.5962,
+    "slag_Li2O": 19.2246,
+    "slag_MnO": 19.441,
+    "slag_MgO": 2.0866
+   }
+  },
+  {
+   "id": "B-Ex6",
+   "source": "US 11,661,638 B2",
+   "role": "hold-out",
+   "observed": {
+    "alloy_kg": 242.0,
+    "slag_kg": 308.0,
+    "alloy_Ni": 54.2,
+    "alloy_Co": 14.1,
+    "alloy_Cu": 24.9,
+    "alloy_Fe": 5.6,
+    "alloy_Mn": 1.1,
+    "slag_Ni": 0.2,
+    "slag_Co": 0.5,
+    "slag_Cu": 0.7,
+    "slag_Fe": 2.8,
+    "slag_SiO2": 7.8,
+    "slag_CaO": 14.0,
+    "slag_Al2O3": 30.7,
+    "slag_Li2O": 14.0,
+    "slag_MnO": 26.9,
+    "slag_MgO": 1.2
+   },
+   "predicted": {
+    "alloy_kg": 259.7985,
+    "slag_kg": 294.5998,
+    "alloy_Ni": 51.8183,
+    "alloy_Co": 13.9642,
+    "alloy_Cu": 24.6287,
+    "alloy_Fe": 8.1735,
+    "alloy_Mn": 1.3506,
+    "slag_Ni": 0.1118,
+    "slag_Co": 0.1551,
+    "slag_Cu": 0.0195,
+    "slag_Fe": 0.4329,
+    "slag_SiO2": 8.0571,
+    "slag_CaO": 14.6346,
+    "slag_Al2O3": 32.1232,
+    "slag_Li2O": 14.2778,
+    "slag_MnO": 27.932,
+    "slag_MgO": 2.1004
+   },
+   "predicted_v1": {
+    "alloy_kg": 260.6225,
+    "slag_kg": 292.8188,
+    "alloy_Ni": 51.6679,
+    "alloy_Co": 13.9429,
+    "alloy_Cu": 24.5554,
+    "alloy_Fe": 8.1567,
+    "alloy_Mn": 1.6189,
+    "slag_Ni": 0.0998,
+    "slag_Co": 0.1356,
+    "slag_Cu": 0.0153,
+    "slag_Fe": 0.4274,
+    "slag_SiO2": 8.1636,
+    "slag_CaO": 14.7236,
+    "slag_Al2O3": 32.3183,
+    "slag_Li2O": 14.0545,
+    "slag_MnO": 27.7885,
+    "slag_MgO": 2.0958
+   }
+  },
+  {
+   "id": "E1",
+   "source": "Sommerfeld et al., EMC 2021",
+   "role": "calibration",
+   "observed": {
+    "Li_slagging": 43.94,
+    "CaO": 33.15,
+    "Al2O3": 34.0,
+    "Li": 6.2,
+    "Mn_in_slag": 0.95,
+    "Co_slag": 0.13,
+    "Ni_slag": 0.0183,
+    "Cu_slag": 0.67,
+    "F_in_slag": 2.07
+   },
+   "predicted": {
+    "Li_slagging": 40.3409,
+    "CaO": 40.1538,
+    "Al2O3": 42.0523,
+    "Li": 5.4294,
+    "Mn_in_slag": 0.7595,
+    "Co_slag": 0.0186,
+    "Ni_slag": 0.0002,
+    "Cu_slag": 0.1215,
+    "F_in_slag": 2.2316
+   },
+   "predicted_v1": {
+    "Li_slagging": 13.8491,
+    "CaO": 44.4416,
+    "Al2O3": 46.5429,
+    "Li": 2.0677,
+    "Mn_in_slag": 0.2099,
+    "Co_slag": 0.0014,
+    "Ni_slag": 0.0,
+    "Cu_slag": 0.0067,
+    "F_in_slag": 4.271
+   }
+  },
+  {
+   "id": "E2",
+   "source": "Sommerfeld et al., EMC 2021",
+   "role": "hold-out",
+   "observed": {
+    "Li_slagging": 43.94,
+    "CaO": 34.85,
+    "Al2O3": 33.45,
+    "Li": 5.68,
+    "Mn_in_slag": 0.61,
+    "Co_slag": 0.22,
+    "Ni_slag": 0.0341,
+    "Cu_slag": 0.87,
+    "F_in_slag": 2.18
+   },
+   "predicted": {
+    "Li_slagging": 40.1276,
+    "CaO": 48.7801,
+    "Al2O3": 35.7606,
+    "Li": 4.5927,
+    "Mn_in_slag": 0.7091,
+    "Co_slag": 0.0175,
+    "Ni_slag": 0.0002,
+    "Cu_slag": 0.1242,
+    "F_in_slag": 2.2508
+   },
+   "predicted_v1": {
+    "Li_slagging": 14.8251,
+    "CaO": 52.8995,
+    "Al2O3": 38.7805,
+    "Li": 1.8442,
+    "Mn_in_slag": 0.2061,
+    "Co_slag": 0.0012,
+    "Ni_slag": 0.0,
+    "Cu_slag": 0.0062,
+    "F_in_slag": 4.1368
+   }
+  },
+  {
+   "id": "E3",
+   "source": "Sommerfeld et al., EMC 2021",
+   "role": "hold-out",
+   "observed": {
+    "Li_slagging": 43.94,
+    "CaO": 44.55,
+    "Al2O3": 28.3,
+    "Li": 4.49,
+    "Mn_in_slag": 0.6,
+    "Co_slag": 0.23,
+    "Ni_slag": 0.0339,
+    "Cu_slag": 0.68,
+    "F_in_slag": 1.75
+   },
+   "predicted": {
+    "Li_slagging": 40.4755,
+    "CaO": 55.105,
+    "Al2O3": 31.0749,
+    "Li": 4.0255,
+    "Mn_in_slag": 0.6726,
+    "Co_slag": 0.0171,
+    "Ni_slag": 0.0002,
+    "Cu_slag": 0.1236,
+    "F_in_slag": 2.2436
+   },
+   "predicted_v1": {
+    "Li_slagging": 15.9354,
+    "CaO": 58.9554,
+    "Al2O3": 33.2462,
+    "Li": 1.6993,
+    "Mn_in_slag": 0.204,
+    "Co_slag": 0.001,
+    "Ni_slag": 0.0,
+    "Cu_slag": 0.0057,
+    "F_in_slag": 3.9764
+   }
+  },
+  {
+   "id": "E4",
+   "source": "Sommerfeld et al., EMC 2021",
+   "role": "calibration",
+   "observed": {
+    "Li_slagging": 40.07,
+    "CaO": 34.1,
+    "Al2O3": 37.05,
+    "Li": 5.56,
+    "Mn_in_slag": 0.42,
+    "Co_slag": 0.21,
+    "Ni_slag": 0.0293,
+    "Cu_slag": 0.64,
+    "F_in_slag": 1.91
+   },
+   "predicted": {
+    "Li_slagging": 31.1037,
+    "CaO": 42.0239,
+    "Al2O3": 44.0109,
+    "Li": 4.393,
+    "Mn_in_slag": 0.4627,
+    "Co_slag": 0.0225,
+    "Ni_slag": 0.0002,
+    "Cu_slag": 0.0815,
+    "F_in_slag": 1.7077
+   },
+   "predicted_v1": {
+    "Li_slagging": 9.9576,
+    "CaO": 45.7918,
+    "Al2O3": 47.957,
+    "Li": 1.5362,
+    "Mn_in_slag": 0.0166,
+    "Co_slag": 0.0001,
+    "Ni_slag": 0.0,
+    "Cu_slag": 0.0013,
+    "F_in_slag": 4.2054
+   }
+  },
+  {
+   "id": "E5",
+   "source": "Sommerfeld et al., EMC 2021",
+   "role": "hold-out",
+   "observed": {
+    "Li_slagging": 31.16,
+    "CaO": 42.1,
+    "Al2O3": 33.6,
+    "Li": 4.23,
+    "Mn_in_slag": 0.14,
+    "Co_slag": 0.13,
+    "Ni_slag": 0.0209,
+    "Cu_slag": 0.46,
+    "F_in_slag": 1.51
+   },
+   "predicted": {
+    "Li_slagging": 31.0469,
+    "CaO": 50.6678,
+    "Al2O3": 37.1444,
+    "Li": 3.7008,
+    "Mn_in_slag": 0.4497,
+    "Co_slag": 0.0221,
+    "Ni_slag": 0.0002,
+    "Cu_slag": 0.0863,
+    "F_in_slag": 1.7924
+   },
+   "predicted_v1": {
+    "Li_slagging": 11.7762,
+    "CaO": 54.1582,
+    "Al2O3": 39.7032,
+    "Li": 1.504,
+    "Mn_in_slag": 0.0161,
+    "Co_slag": 0.0001,
+    "Ni_slag": 0.0,
+    "Cu_slag": 0.0013,
+    "F_in_slag": 4.1171
+   }
+  },
+  {
+   "id": "E6",
+   "source": "Sommerfeld et al., EMC 2021",
+   "role": "calibration",
+   "observed": {
+    "Li_slagging": 17.45,
+    "CaO": 47.11,
+    "Al2O3": 32.6,
+    "Li": 2.55,
+    "Mn_in_slag": 0.08,
+    "Co_slag": 0.06,
+    "Ni_slag": 0.0071,
+    "Cu_slag": 0.28,
+    "F_in_slag": 1.3
+   },
+   "predicted": {
+    "Li_slagging": 31.1889,
+    "CaO": 56.9734,
+    "Al2O3": 32.1285,
+    "Li": 3.2156,
+    "Mn_in_slag": 0.4325,
+    "Co_slag": 0.0215,
+    "Ni_slag": 0.0002,
+    "Cu_slag": 0.0901,
+    "F_in_slag": 1.839
+   },
+   "predicted_v1": {
+    "Li_slagging": 13.3341,
+    "CaO": 60.1346,
+    "Al2O3": 33.9112,
+    "Li": 1.4544,
+    "Mn_in_slag": 0.0168,
+    "Co_slag": 0.0001,
+    "Ni_slag": 0.0,
+    "Cu_slag": 0.0013,
+    "F_in_slag": 3.9813
+   }
+  },
+  {
+   "id": "P3",
+   "source": "US 12,438,209 B2",
+   "role": "calibration",
+   "observed": {
+    "alloy_kg": 119.0,
+    "slag_kg": 128.0,
+    "alloy_Ni": 69.1,
+    "alloy_Co": 23.2,
+    "alloy_Cu": 3.3,
+    "alloy_Fe": 0.8,
+    "alloy_Mn": 3.4,
+    "alloy_P": 0.2,
+    "slag_Ni": 0.1,
+    "slag_Co": 0.3,
+    "slag_Cu": 0.1,
+    "slag_Fe": 0.2,
+    "slag_SiO2": 17.0,
+    "slag_CaO": 16.5,
+    "slag_Al2O3": 21.9,
+    "slag_Li2O": 16.5,
+    "slag_MnO": 24.2,
+    "slag_P2O5": 0.9,
+    "slag_MgO": 2.3
+   },
+   "predicted": {
+    "alloy_kg": 120.6628,
+    "slag_kg": 144.4434,
+    "alloy_Ni": 71.4534,
+    "alloy_Co": 23.5674,
+    "alloy_Cu": 3.4719,
+    "alloy_Fe": 0.4977,
+    "alloy_Mn": 0.0864,
+    "alloy_P": 0.1527,
+    "slag_Ni": 0.2451,
+    "slag_Co": 0.6542,
+    "slag_Cu": 0.0057,
+    "slag_Fe": 0.2744,
+    "slag_SiO2": 15.9595,
+    "slag_CaO": 16.9305,
+    "slag_Al2O3": 20.669,
+    "slag_Li2O": 17.0981,
+    "slag_MnO": 25.3062,
+    "slag_P2O5": 0.4856,
+    "slag_MgO": 2.0881
+   },
+   "predicted_v1": {
+    "alloy_kg": 121.2367,
+    "slag_kg": 142.0537,
+    "alloy_Ni": 71.1638,
+    "alloy_Co": 23.5831,
+    "alloy_Cu": 3.4567,
+    "alloy_Fe": 0.5054,
+    "alloy_Mn": 0.0888,
+    "alloy_P": 0.3635,
+    "slag_Ni": 0.2068,
+    "slag_Co": 0.5562,
+    "slag_Cu": 0.0046,
+    "slag_Fe": 0.2705,
+    "slag_SiO2": 16.105,
+    "slag_CaO": 17.2151,
+    "slag_Al2O3": 21.0164,
+    "slag_Li2O": 16.5252,
+    "slag_MnO": 25.7284,
+    "slag_P2O5": 0.0001,
+    "slag_MgO": 2.0913
+   }
+  },
+  {
+   "id": "L1",
+   "source": "Lucas et al., J. Sustain. Metall. (2026)",
+   "role": "blind",
+   "observed": {
+    "Li_slagging": 69.0,
+    "Mn_to_alloy": 45.0,
+    "alloy_Ni": 34.4,
+    "alloy_Co": 26.9,
+    "alloy_Cu": 23.8,
+    "alloy_Fe": 8.3,
+    "alloy_Mn": 5.2,
+    "SiO2": 12.40794,
+    "CaO": 14.13192,
+    "Al2O3": 50.07175,
+    "Li": 3.7,
+    "Mn_in_slag": 6.6,
+    "Co_slag": 0.1,
+    "Ni_slag": 0.1,
+    "Cu_slag": 0.1,
+    "F_in_slag": 0.8
+   },
+   "predicted": {
+    "Li_slagging": 88.1043,
+    "Mn_to_alloy": 0.3178,
+    "alloy_Ni": 41.9766,
+    "alloy_Co": 31.0391,
+    "alloy_Cu": 22.2537,
+    "alloy_Fe": 4.3551,
+    "alloy_Mn": 0.086,
+    "SiO2": 10.6248,
+    "CaO": 16.4275,
+    "Al2O3": 43.7461,
+    "Li": 4.3692,
+    "Mn_in_slag": 11.1669,
+    "Co_slag": 0.4551,
+    "Ni_slag": 0.0827,
+    "Cu_slag": 0.1087,
+    "F_in_slag": 1.2807
+   },
+   "predicted_v1": {
+    "Li_slagging": 87.3242,
+    "Mn_to_alloy": 0.2685,
+    "alloy_Ni": 42.0598,
+    "alloy_Co": 31.1577,
+    "alloy_Cu": 22.2869,
+    "alloy_Fe": 4.1353,
+    "alloy_Mn": 0.0728,
+    "SiO2": 10.6127,
+    "CaO": 16.3854,
+    "Al2O3": 43.634,
+    "Li": 4.3194,
+    "Mn_in_slag": 11.1438,
+    "Co_slag": 0.4214,
+    "Ni_slag": 0.0703,
+    "Cu_slag": 0.1065,
+    "F_in_slag": 1.6523
+   }
+  }
+ ],
+ "rows": [
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "slag_kg",
+   "observed": 1.0156,
+   "predicted": 0.9268,
+   "predicted_v1": 0.9192,
+   "error": -0.0888,
+   "unit": "kg"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "metal_kg",
+   "observed": 3.4626,
+   "predicted": 3.8149,
+   "predicted_v1": 3.8124,
+   "error": 0.3523,
+   "unit": "kg"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "SiO2",
+   "observed": 56.2,
+   "predicted": 53.8685,
+   "predicted_v1": 53.8711,
+   "error": -2.3315,
+   "unit": "wt%"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "Al2O3",
+   "observed": 22.0,
+   "predicted": 26.4166,
+   "predicted_v1": 26.6165,
+   "error": 4.4166,
+   "unit": "wt%"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "Li",
+   "observed": 5.53,
+   "predicted": 6.1339,
+   "predicted_v1": 5.652,
+   "error": 0.6039,
+   "unit": "wt%"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "Li_slagging",
+   "observed": 71.6361,
+   "predicted": 72.5144,
+   "predicted_v1": 66.27,
+   "error": 0.8784,
+   "unit": "% of input"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "Mn_slagging",
+   "observed": 62.7031,
+   "predicted": 46.5441,
+   "predicted_v1": 46.7898,
+   "error": -16.1591,
+   "unit": "% of input"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "Co_slag",
+   "observed": 0.09,
+   "predicted": 0.349,
+   "predicted_v1": 0.3913,
+   "error": 0.259,
+   "unit": "wt%"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "Ni_slag",
+   "observed": 0.01,
+   "predicted": 0.0405,
+   "predicted_v1": 0.0457,
+   "error": 0.0305,
+   "unit": "wt%"
+  },
+  {
+   "case": "A1",
+   "role": "calibration",
+   "quantity": "Cu_slag",
+   "observed": 0.23,
+   "predicted": 1.2445,
+   "predicted_v1": 1.3921,
+   "error": 1.0145,
+   "unit": "wt%"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "slag_kg",
+   "observed": 1.2468,
+   "predicted": 0.8967,
+   "predicted_v1": 0.8926,
+   "error": -0.3501,
+   "unit": "kg"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "metal_kg",
+   "observed": 3.5119,
+   "predicted": 3.6983,
+   "predicted_v1": 3.6936,
+   "error": 0.1864,
+   "unit": "kg"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "SiO2",
+   "observed": 53.4,
+   "predicted": 52.7512,
+   "predicted_v1": 52.971,
+   "error": -0.6488,
+   "unit": "wt%"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "Al2O3",
+   "observed": 20.2,
+   "predicted": 27.3159,
+   "predicted_v1": 27.4244,
+   "error": 7.1159,
+   "unit": "wt%"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "Li",
+   "observed": 5.18,
+   "predicted": 6.2936,
+   "predicted_v1": 5.725,
+   "error": 1.1136,
+   "unit": "wt%"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "Li_slagging",
+   "observed": 82.3779,
+   "predicted": 71.9851,
+   "predicted_v1": 65.1777,
+   "error": -10.3928,
+   "unit": "% of input"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "Mn_slagging",
+   "observed": 76.2932,
+   "predicted": 44.2939,
+   "predicted_v1": 44.5012,
+   "error": -31.9993,
+   "unit": "% of input"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "Co_slag",
+   "observed": 1.44,
+   "predicted": 0.3161,
+   "predicted_v1": 0.3675,
+   "error": -1.1239,
+   "unit": "wt%"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "Ni_slag",
+   "observed": 0.05,
+   "predicted": 0.0366,
+   "predicted_v1": 0.043,
+   "error": -0.0134,
+   "unit": "wt%"
+  },
+  {
+   "case": "A2",
+   "role": "hold-out",
+   "quantity": "Cu_slag",
+   "observed": 1.4,
+   "predicted": 1.0688,
+   "predicted_v1": 1.2394,
+   "error": -0.3312,
+   "unit": "wt%"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "slag_kg",
+   "observed": 0.9927,
+   "predicted": 0.8512,
+   "predicted_v1": 0.8534,
+   "error": -0.1415,
+   "unit": "kg"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "metal_kg",
+   "observed": 3.08,
+   "predicted": 3.4584,
+   "predicted_v1": 3.4502,
+   "error": 0.3784,
+   "unit": "kg"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "SiO2",
+   "observed": 49.7,
+   "predicted": 50.8563,
+   "predicted_v1": 51.5144,
+   "error": 1.1563,
+   "unit": "wt%"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "Al2O3",
+   "observed": 27.1,
+   "predicted": 28.8113,
+   "predicted_v1": 28.7166,
+   "error": 1.7113,
+   "unit": "wt%"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "Li",
+   "observed": 5.84,
+   "predicted": 6.5652,
+   "predicted_v1": 5.8559,
+   "error": 0.7252,
+   "unit": "wt%"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "Li_slagging",
+   "observed": 73.946,
+   "predicted": 71.2751,
+   "predicted_v1": 63.7416,
+   "error": -2.6709,
+   "unit": "% of input"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "Mn_slagging",
+   "observed": 46.0351,
+   "predicted": 40.6664,
+   "predicted_v1": 40.9866,
+   "error": -5.3687,
+   "unit": "% of input"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "Co_slag",
+   "observed": 0.41,
+   "predicted": 0.2696,
+   "predicted_v1": 0.3351,
+   "error": -0.1404,
+   "unit": "wt%"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "Ni_slag",
+   "observed": 0.05,
+   "predicted": 0.0312,
+   "predicted_v1": 0.0394,
+   "error": -0.0188,
+   "unit": "wt%"
+  },
+  {
+   "case": "A3",
+   "role": "calibration",
+   "quantity": "Cu_slag",
+   "observed": 0.39,
+   "predicted": 0.8168,
+   "predicted_v1": 1.0108,
+   "error": 0.4268,
+   "unit": "wt%"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "slag_kg",
+   "observed": 0.8511,
+   "predicted": 0.8069,
+   "predicted_v1": 0.8179,
+   "error": -0.0442,
+   "unit": "kg"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "metal_kg",
+   "observed": 2.9583,
+   "predicted": 3.0873,
+   "predicted_v1": 3.0751,
+   "error": 0.129,
+   "unit": "kg"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "SiO2",
+   "observed": 46.5,
+   "predicted": 48.6977,
+   "predicted_v1": 49.9554,
+   "error": 2.1977,
+   "unit": "wt%"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "Al2O3",
+   "observed": 30.2,
+   "predicted": 30.4566,
+   "predicted_v1": 30.0294,
+   "error": 0.2566,
+   "unit": "wt%"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "Li",
+   "observed": 6.24,
+   "predicted": 6.8824,
+   "predicted_v1": 6.0314,
+   "error": 0.6424,
+   "unit": "wt%"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "Li_slagging",
+   "observed": 67.7406,
+   "predicted": 70.8383,
+   "predicted_v1": 62.9236,
+   "error": 3.0977,
+   "unit": "% of input"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "Mn_slagging",
+   "observed": 19.6175,
+   "predicted": 36.9047,
+   "predicted_v1": 37.5175,
+   "error": 17.2871,
+   "unit": "% of input"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "Co_slag",
+   "observed": 0.25,
+   "predicted": 0.2301,
+   "predicted_v1": 0.3103,
+   "error": -0.0199,
+   "unit": "wt%"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "Ni_slag",
+   "observed": 0.03,
+   "predicted": 0.0266,
+   "predicted_v1": 0.0366,
+   "error": -0.0034,
+   "unit": "wt%"
+  },
+  {
+   "case": "A4",
+   "role": "calibration",
+   "quantity": "Cu_slag",
+   "observed": 0.4,
+   "predicted": 0.582,
+   "predicted_v1": 0.7768,
+   "error": 0.182,
+   "unit": "wt%"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "slag_kg",
+   "observed": 0.7422,
+   "predicted": 0.5446,
+   "predicted_v1": 0.5323,
+   "error": -0.1976,
+   "unit": "kg"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "metal_kg",
+   "observed": 3.3938,
+   "predicted": 3.7696,
+   "predicted_v1": 3.767,
+   "error": 0.3758,
+   "unit": "kg"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "SiO2",
+   "observed": 43.1,
+   "predicted": 29.1666,
+   "predicted_v1": 29.6984,
+   "error": -13.9334,
+   "unit": "wt%"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "Al2O3",
+   "observed": 32.2,
+   "predicted": 44.9518,
+   "predicted_v1": 45.9472,
+   "error": 12.7518,
+   "unit": "wt%"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "Li",
+   "observed": 6.77,
+   "predicted": 9.4932,
+   "predicted_v1": 8.2765,
+   "error": 2.7232,
+   "unit": "wt%"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "Li_slagging",
+   "observed": 64.0905,
+   "predicted": 65.9385,
+   "predicted_v1": 56.1893,
+   "error": 1.848,
+   "unit": "% of input"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "Mn_slagging",
+   "observed": 43.1759,
+   "predicted": 27.8224,
+   "predicted_v1": 27.5995,
+   "error": -15.3535,
+   "unit": "% of input"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "Co_slag",
+   "observed": 0.07,
+   "predicted": 0.0357,
+   "predicted_v1": 0.0311,
+   "error": -0.0343,
+   "unit": "wt%"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "Ni_slag",
+   "observed": 0.01,
+   "predicted": 0.003,
+   "predicted_v1": 0.0026,
+   "error": -0.007,
+   "unit": "wt%"
+  },
+  {
+   "case": "A5",
+   "role": "hold-out",
+   "quantity": "Cu_slag",
+   "observed": 0.35,
+   "predicted": 0.1342,
+   "predicted_v1": 0.1156,
+   "error": -0.2158,
+   "unit": "wt%"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "slag_kg",
+   "observed": 0.714,
+   "predicted": 0.567,
+   "predicted_v1": 0.5524,
+   "error": -0.147,
+   "unit": "kg"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "metal_kg",
+   "observed": 3.4014,
+   "predicted": 3.8648,
+   "predicted_v1": 3.8636,
+   "error": 0.4634,
+   "unit": "kg"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "SiO2",
+   "observed": 41.8,
+   "predicted": 31.5194,
+   "predicted_v1": 31.6298,
+   "error": -10.2806,
+   "unit": "wt%"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "Al2O3",
+   "observed": 33.4,
+   "predicted": 43.1549,
+   "predicted_v1": 44.2603,
+   "error": 9.7549,
+   "unit": "wt%"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "Li",
+   "observed": 7.4,
+   "predicted": 9.2295,
+   "predicted_v1": 8.1701,
+   "error": 1.8295,
+   "unit": "wt%"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "Li_slagging",
+   "observed": 67.3929,
+   "predicted": 66.7544,
+   "predicted_v1": 57.5629,
+   "error": -0.6385,
+   "unit": "% of input"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "Mn_slagging",
+   "observed": 13.7145,
+   "predicted": 30.0242,
+   "predicted_v1": 29.9293,
+   "error": 16.3097,
+   "unit": "% of input"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "Co_slag",
+   "observed": 0.06,
+   "predicted": 0.0423,
+   "predicted_v1": 0.0369,
+   "error": -0.0177,
+   "unit": "wt%"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "Ni_slag",
+   "observed": 0.01,
+   "predicted": 0.0037,
+   "predicted_v1": 0.0032,
+   "error": -0.0063,
+   "unit": "wt%"
+  },
+  {
+   "case": "A6",
+   "role": "hold-out",
+   "quantity": "Cu_slag",
+   "observed": 0.1,
+   "predicted": 0.1627,
+   "predicted_v1": 0.1405,
+   "error": 0.0627,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "alloy_kg",
+   "observed": 243.0,
+   "predicted": 247.5266,
+   "predicted_v1": 247.4832,
+   "error": 4.5266,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_kg",
+   "observed": 189.0,
+   "predicted": 195.9995,
+   "predicted_v1": 195.3937,
+   "error": 6.9995,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "alloy_Ni",
+   "observed": 54.3,
+   "predicted": 54.3224,
+   "predicted_v1": 54.3557,
+   "error": 0.0224,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "alloy_Co",
+   "observed": 14.1,
+   "predicted": 14.2892,
+   "predicted_v1": 14.3238,
+   "error": 0.1892,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "alloy_Cu",
+   "observed": 25.0,
+   "predicted": 25.3879,
+   "predicted_v1": 25.3967,
+   "error": 0.3879,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "alloy_Fe",
+   "observed": 5.5,
+   "predicted": 5.8568,
+   "predicted_v1": 5.7947,
+   "error": 0.3568,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "alloy_Mn",
+   "observed": 1.1,
+   "predicted": 0.1325,
+   "predicted_v1": 0.1216,
+   "error": -0.9675,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_Ni",
+   "observed": 0.2,
+   "predicted": 0.1562,
+   "predicted_v1": 0.1259,
+   "error": -0.0438,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_Co",
+   "observed": 0.5,
+   "predicted": 0.2553,
+   "predicted_v1": 0.2153,
+   "error": -0.2447,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_Cu",
+   "observed": 0.6,
+   "predicted": 0.0954,
+   "predicted_v1": 0.0897,
+   "error": -0.5046,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_Fe",
+   "observed": 2.5,
+   "predicted": 1.519,
+   "predicted_v1": 1.6036,
+   "error": -0.981,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_SiO2",
+   "observed": 12.7,
+   "predicted": 13.7348,
+   "predicted_v1": 13.8096,
+   "error": 1.0348,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_CaO",
+   "observed": 22.8,
+   "predicted": 23.3561,
+   "predicted_v1": 23.4282,
+   "error": 0.5561,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_Al2O3",
+   "observed": 25.1,
+   "predicted": 24.881,
+   "predicted_v1": 24.9579,
+   "error": -0.219,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_Li2O",
+   "observed": 11.4,
+   "predicted": 10.6078,
+   "predicted_v1": 10.2588,
+   "error": -0.7922,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_MnO",
+   "observed": 22.0,
+   "predicted": 22.808,
+   "predicted_v1": 22.8963,
+   "error": 0.808,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex3",
+   "role": "calibration",
+   "quantity": "slag_MgO",
+   "observed": 1.2,
+   "predicted": 2.058,
+   "predicted_v1": 2.0562,
+   "error": 0.858,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "alloy_kg",
+   "observed": 241.0,
+   "predicted": 252.2642,
+   "predicted_v1": 252.4386,
+   "error": 11.2642,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_kg",
+   "observed": 220.0,
+   "predicted": 213.2502,
+   "predicted_v1": 212.8562,
+   "error": -6.7498,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "alloy_Ni",
+   "observed": 54.6,
+   "predicted": 53.2886,
+   "predicted_v1": 53.2811,
+   "error": -1.3114,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "alloy_Co",
+   "observed": 14.1,
+   "predicted": 14.0363,
+   "predicted_v1": 14.0652,
+   "error": -0.0637,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "alloy_Cu",
+   "observed": 25.2,
+   "predicted": 24.9642,
+   "predicted_v1": 24.9509,
+   "error": -0.2358,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "alloy_Fe",
+   "observed": 5.5,
+   "predicted": 6.6049,
+   "predicted_v1": 6.5994,
+   "error": 1.1049,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "alloy_Mn",
+   "observed": 0.6,
+   "predicted": 0.6838,
+   "predicted_v1": 0.6346,
+   "error": 0.0838,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_Ni",
+   "observed": 0.1,
+   "predicted": 0.1621,
+   "predicted_v1": 0.127,
+   "error": 0.0621,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_Co",
+   "observed": 0.4,
+   "predicted": 0.217,
+   "predicted_v1": 0.1715,
+   "error": -0.183,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_Cu",
+   "observed": 0.5,
+   "predicted": 0.026,
+   "predicted_v1": 0.021,
+   "error": -0.474,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_Fe",
+   "observed": 2.1,
+   "predicted": 0.3814,
+   "predicted_v1": 0.3832,
+   "error": -1.7186,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_SiO2",
+   "observed": 23.7,
+   "predicted": 24.9753,
+   "predicted_v1": 24.9517,
+   "error": 1.2753,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_CaO",
+   "observed": 12.3,
+   "predicted": 13.9799,
+   "predicted_v1": 14.0056,
+   "error": 1.6799,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_Al2O3",
+   "observed": 21.5,
+   "predicted": 22.8692,
+   "predicted_v1": 22.9113,
+   "error": 1.3692,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_Li2O",
+   "observed": 9.8,
+   "predicted": 9.8321,
+   "predicted_v1": 9.5352,
+   "error": 0.0321,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_MnO",
+   "observed": 19.7,
+   "predicted": 20.1178,
+   "predicted_v1": 20.2295,
+   "error": 0.4178,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex4",
+   "role": "calibration",
+   "quantity": "slag_MgO",
+   "observed": 9.0,
+   "predicted": 7.2387,
+   "predicted_v1": 7.4738,
+   "error": -1.7613,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "alloy_kg",
+   "observed": 164.0,
+   "predicted": 182.9879,
+   "predicted_v1": 187.4156,
+   "error": 18.9879,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_kg",
+   "observed": 259.0,
+   "predicted": 242.6557,
+   "predicted_v1": 236.0773,
+   "error": -16.3443,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "alloy_Ni",
+   "observed": 32.8,
+   "predicted": 30.2141,
+   "predicted_v1": 29.5247,
+   "error": -2.5859,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "alloy_Co",
+   "observed": 32.9,
+   "predicted": 30.3366,
+   "predicted_v1": 29.8001,
+   "error": -2.5634,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "alloy_Cu",
+   "observed": 33.2,
+   "predicted": 32.0788,
+   "predicted_v1": 31.3302,
+   "error": -1.1212,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "alloy_Fe",
+   "observed": 0.4,
+   "predicted": 0.1296,
+   "predicted_v1": 0.1306,
+   "error": -0.2704,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "alloy_Mn",
+   "observed": 0.8,
+   "predicted": 5.3086,
+   "predicted_v1": 7.2983,
+   "error": 4.5086,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_Ni",
+   "observed": 0.1,
+   "predicted": 0.1329,
+   "predicted_v1": 0.1171,
+   "error": 0.0329,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_Co",
+   "observed": 1.2,
+   "predicted": 1.0974,
+   "predicted_v1": 0.9847,
+   "error": -0.1026,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_Cu",
+   "observed": 0.9,
+   "predicted": 0.2213,
+   "predicted_v1": 0.2199,
+   "error": -0.6787,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_Fe",
+   "observed": 0.2,
+   "predicted": 0.1072,
+   "predicted_v1": 0.107,
+   "error": -0.0928,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_SiO2",
+   "observed": 20.1,
+   "predicted": 19.7457,
+   "predicted_v1": 20.2531,
+   "error": -0.3543,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_CaO",
+   "observed": 10.4,
+   "predicted": 12.2802,
+   "predicted_v1": 12.6223,
+   "error": 1.8802,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_Al2O3",
+   "observed": 21.9,
+   "predicted": 23.9296,
+   "predicted_v1": 24.5962,
+   "error": 2.0296,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_Li2O",
+   "observed": 18.2,
+   "predicted": 19.0336,
+   "predicted_v1": 19.2246,
+   "error": 0.8336,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_MnO",
+   "observed": 23.7,
+   "predicted": 21.0235,
+   "predicted_v1": 19.441,
+   "error": -2.6765,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex5",
+   "role": "hold-out",
+   "quantity": "slag_MgO",
+   "observed": 2.8,
+   "predicted": 2.0788,
+   "predicted_v1": 2.0866,
+   "error": -0.7212,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "alloy_kg",
+   "observed": 242.0,
+   "predicted": 259.7985,
+   "predicted_v1": 260.6225,
+   "error": 17.7985,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_kg",
+   "observed": 308.0,
+   "predicted": 294.5998,
+   "predicted_v1": 292.8188,
+   "error": -13.4002,
+   "unit": "kg"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "alloy_Ni",
+   "observed": 54.2,
+   "predicted": 51.8183,
+   "predicted_v1": 51.6679,
+   "error": -2.3817,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "alloy_Co",
+   "observed": 14.1,
+   "predicted": 13.9642,
+   "predicted_v1": 13.9429,
+   "error": -0.1358,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "alloy_Cu",
+   "observed": 24.9,
+   "predicted": 24.6287,
+   "predicted_v1": 24.5554,
+   "error": -0.2713,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "alloy_Fe",
+   "observed": 5.6,
+   "predicted": 8.1735,
+   "predicted_v1": 8.1567,
+   "error": 2.5735,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "alloy_Mn",
+   "observed": 1.1,
+   "predicted": 1.3506,
+   "predicted_v1": 1.6189,
+   "error": 0.2506,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_Ni",
+   "observed": 0.2,
+   "predicted": 0.1118,
+   "predicted_v1": 0.0998,
+   "error": -0.0882,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_Co",
+   "observed": 0.5,
+   "predicted": 0.1551,
+   "predicted_v1": 0.1356,
+   "error": -0.3449,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_Cu",
+   "observed": 0.7,
+   "predicted": 0.0195,
+   "predicted_v1": 0.0153,
+   "error": -0.6805,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_Fe",
+   "observed": 2.8,
+   "predicted": 0.4329,
+   "predicted_v1": 0.4274,
+   "error": -2.3671,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_SiO2",
+   "observed": 7.8,
+   "predicted": 8.0571,
+   "predicted_v1": 8.1636,
+   "error": 0.2571,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_CaO",
+   "observed": 14.0,
+   "predicted": 14.6346,
+   "predicted_v1": 14.7236,
+   "error": 0.6346,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_Al2O3",
+   "observed": 30.7,
+   "predicted": 32.1232,
+   "predicted_v1": 32.3183,
+   "error": 1.4232,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_Li2O",
+   "observed": 14.0,
+   "predicted": 14.2778,
+   "predicted_v1": 14.0545,
+   "error": 0.2778,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_MnO",
+   "observed": 26.9,
+   "predicted": 27.932,
+   "predicted_v1": 27.7885,
+   "error": 1.032,
+   "unit": "wt%"
+  },
+  {
+   "case": "B-Ex6",
+   "role": "hold-out",
+   "quantity": "slag_MgO",
+   "observed": 1.2,
+   "predicted": 2.1004,
+   "predicted_v1": 2.0958,
+   "error": 0.9004,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "Li_slagging",
+   "observed": 43.94,
+   "predicted": 40.3409,
+   "predicted_v1": 13.8491,
+   "error": -3.5991,
+   "unit": "% of input"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "CaO",
+   "observed": 33.15,
+   "predicted": 40.1538,
+   "predicted_v1": 44.4416,
+   "error": 7.0038,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "Al2O3",
+   "observed": 34.0,
+   "predicted": 42.0523,
+   "predicted_v1": 46.5429,
+   "error": 8.0523,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "Li",
+   "observed": 6.2,
+   "predicted": 5.4294,
+   "predicted_v1": 2.0677,
+   "error": -0.7706,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "Mn_in_slag",
+   "observed": 0.95,
+   "predicted": 0.7595,
+   "predicted_v1": 0.2099,
+   "error": -0.1905,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "Co_slag",
+   "observed": 0.13,
+   "predicted": 0.0186,
+   "predicted_v1": 0.0014,
+   "error": -0.1114,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "Ni_slag",
+   "observed": 0.0183,
+   "predicted": 0.0002,
+   "predicted_v1": 0.0,
+   "error": -0.0181,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "Cu_slag",
+   "observed": 0.67,
+   "predicted": 0.1215,
+   "predicted_v1": 0.0067,
+   "error": -0.5485,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "role": "calibration",
+   "quantity": "F_in_slag",
+   "observed": 2.07,
+   "predicted": 2.2316,
+   "predicted_v1": 4.271,
+   "error": 0.1616,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "Li_slagging",
+   "observed": 43.94,
+   "predicted": 40.1276,
+   "predicted_v1": 14.8251,
+   "error": -3.8124,
+   "unit": "% of input"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "CaO",
+   "observed": 34.85,
+   "predicted": 48.7801,
+   "predicted_v1": 52.8995,
+   "error": 13.9301,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "Al2O3",
+   "observed": 33.45,
+   "predicted": 35.7606,
+   "predicted_v1": 38.7805,
+   "error": 2.3106,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "Li",
+   "observed": 5.68,
+   "predicted": 4.5927,
+   "predicted_v1": 1.8442,
+   "error": -1.0873,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "Mn_in_slag",
+   "observed": 0.61,
+   "predicted": 0.7091,
+   "predicted_v1": 0.2061,
+   "error": 0.0991,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "Co_slag",
+   "observed": 0.22,
+   "predicted": 0.0175,
+   "predicted_v1": 0.0012,
+   "error": -0.2025,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "Ni_slag",
+   "observed": 0.0341,
+   "predicted": 0.0002,
+   "predicted_v1": 0.0,
+   "error": -0.0339,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "Cu_slag",
+   "observed": 0.87,
+   "predicted": 0.1242,
+   "predicted_v1": 0.0062,
+   "error": -0.7458,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "role": "hold-out",
+   "quantity": "F_in_slag",
+   "observed": 2.18,
+   "predicted": 2.2508,
+   "predicted_v1": 4.1368,
+   "error": 0.0708,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "Li_slagging",
+   "observed": 43.94,
+   "predicted": 40.4755,
+   "predicted_v1": 15.9354,
+   "error": -3.4645,
+   "unit": "% of input"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "CaO",
+   "observed": 44.55,
+   "predicted": 55.105,
+   "predicted_v1": 58.9554,
+   "error": 10.555,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "Al2O3",
+   "observed": 28.3,
+   "predicted": 31.0749,
+   "predicted_v1": 33.2462,
+   "error": 2.7749,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "Li",
+   "observed": 4.49,
+   "predicted": 4.0255,
+   "predicted_v1": 1.6993,
+   "error": -0.4645,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "Mn_in_slag",
+   "observed": 0.6,
+   "predicted": 0.6726,
+   "predicted_v1": 0.204,
+   "error": 0.0726,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "Co_slag",
+   "observed": 0.23,
+   "predicted": 0.0171,
+   "predicted_v1": 0.001,
+   "error": -0.2129,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "Ni_slag",
+   "observed": 0.0339,
+   "predicted": 0.0002,
+   "predicted_v1": 0.0,
+   "error": -0.0337,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "Cu_slag",
+   "observed": 0.68,
+   "predicted": 0.1236,
+   "predicted_v1": 0.0057,
+   "error": -0.5564,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "role": "hold-out",
+   "quantity": "F_in_slag",
+   "observed": 1.75,
+   "predicted": 2.2436,
+   "predicted_v1": 3.9764,
+   "error": 0.4936,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "Li_slagging",
+   "observed": 40.07,
+   "predicted": 31.1037,
+   "predicted_v1": 9.9576,
+   "error": -8.9663,
+   "unit": "% of input"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "CaO",
+   "observed": 34.1,
+   "predicted": 42.0239,
+   "predicted_v1": 45.7918,
+   "error": 7.9239,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "Al2O3",
+   "observed": 37.05,
+   "predicted": 44.0109,
+   "predicted_v1": 47.957,
+   "error": 6.9609,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "Li",
+   "observed": 5.56,
+   "predicted": 4.393,
+   "predicted_v1": 1.5362,
+   "error": -1.167,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "Mn_in_slag",
+   "observed": 0.42,
+   "predicted": 0.4627,
+   "predicted_v1": 0.0166,
+   "error": 0.0427,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "Co_slag",
+   "observed": 0.21,
+   "predicted": 0.0225,
+   "predicted_v1": 0.0001,
+   "error": -0.1875,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "Ni_slag",
+   "observed": 0.0293,
+   "predicted": 0.0002,
+   "predicted_v1": 0.0,
+   "error": -0.0291,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "Cu_slag",
+   "observed": 0.64,
+   "predicted": 0.0815,
+   "predicted_v1": 0.0013,
+   "error": -0.5585,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "role": "calibration",
+   "quantity": "F_in_slag",
+   "observed": 1.91,
+   "predicted": 1.7077,
+   "predicted_v1": 4.2054,
+   "error": -0.2023,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "Li_slagging",
+   "observed": 31.16,
+   "predicted": 31.0469,
+   "predicted_v1": 11.7762,
+   "error": -0.1131,
+   "unit": "% of input"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "CaO",
+   "observed": 42.1,
+   "predicted": 50.6678,
+   "predicted_v1": 54.1582,
+   "error": 8.5678,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "Al2O3",
+   "observed": 33.6,
+   "predicted": 37.1444,
+   "predicted_v1": 39.7032,
+   "error": 3.5444,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "Li",
+   "observed": 4.23,
+   "predicted": 3.7008,
+   "predicted_v1": 1.504,
+   "error": -0.5292,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "Mn_in_slag",
+   "observed": 0.14,
+   "predicted": 0.4497,
+   "predicted_v1": 0.0161,
+   "error": 0.3097,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "Co_slag",
+   "observed": 0.13,
+   "predicted": 0.0221,
+   "predicted_v1": 0.0001,
+   "error": -0.1079,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "Ni_slag",
+   "observed": 0.0209,
+   "predicted": 0.0002,
+   "predicted_v1": 0.0,
+   "error": -0.0207,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "Cu_slag",
+   "observed": 0.46,
+   "predicted": 0.0863,
+   "predicted_v1": 0.0013,
+   "error": -0.3737,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "role": "hold-out",
+   "quantity": "F_in_slag",
+   "observed": 1.51,
+   "predicted": 1.7924,
+   "predicted_v1": 4.1171,
+   "error": 0.2824,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "Li_slagging",
+   "observed": 17.45,
+   "predicted": 31.1889,
+   "predicted_v1": 13.3341,
+   "error": 13.7389,
+   "unit": "% of input"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "CaO",
+   "observed": 47.11,
+   "predicted": 56.9734,
+   "predicted_v1": 60.1346,
+   "error": 9.8634,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "Al2O3",
+   "observed": 32.6,
+   "predicted": 32.1285,
+   "predicted_v1": 33.9112,
+   "error": -0.4715,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "Li",
+   "observed": 2.55,
+   "predicted": 3.2156,
+   "predicted_v1": 1.4544,
+   "error": 0.6656,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "Mn_in_slag",
+   "observed": 0.08,
+   "predicted": 0.4325,
+   "predicted_v1": 0.0168,
+   "error": 0.3525,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "Co_slag",
+   "observed": 0.06,
+   "predicted": 0.0215,
+   "predicted_v1": 0.0001,
+   "error": -0.0385,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "Ni_slag",
+   "observed": 0.0071,
+   "predicted": 0.0002,
+   "predicted_v1": 0.0,
+   "error": -0.0069,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "Cu_slag",
+   "observed": 0.28,
+   "predicted": 0.0901,
+   "predicted_v1": 0.0013,
+   "error": -0.1899,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "role": "calibration",
+   "quantity": "F_in_slag",
+   "observed": 1.3,
+   "predicted": 1.839,
+   "predicted_v1": 3.9813,
+   "error": 0.539,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "alloy_kg",
+   "observed": 119.0,
+   "predicted": 120.6628,
+   "predicted_v1": 121.2367,
+   "error": 1.6628,
+   "unit": "kg"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_kg",
+   "observed": 128.0,
+   "predicted": 144.4434,
+   "predicted_v1": 142.0537,
+   "error": 16.4434,
+   "unit": "kg"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "alloy_Ni",
+   "observed": 69.1,
+   "predicted": 71.4534,
+   "predicted_v1": 71.1638,
+   "error": 2.3534,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "alloy_Co",
+   "observed": 23.2,
+   "predicted": 23.5674,
+   "predicted_v1": 23.5831,
+   "error": 0.3674,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "alloy_Cu",
+   "observed": 3.3,
+   "predicted": 3.4719,
+   "predicted_v1": 3.4567,
+   "error": 0.1719,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "alloy_Fe",
+   "observed": 0.8,
+   "predicted": 0.4977,
+   "predicted_v1": 0.5054,
+   "error": -0.3023,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "alloy_Mn",
+   "observed": 3.4,
+   "predicted": 0.0864,
+   "predicted_v1": 0.0888,
+   "error": -3.3136,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "alloy_P",
+   "observed": 0.2,
+   "predicted": 0.1527,
+   "predicted_v1": 0.3635,
+   "error": -0.0473,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_Ni",
+   "observed": 0.1,
+   "predicted": 0.2451,
+   "predicted_v1": 0.2068,
+   "error": 0.1451,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_Co",
+   "observed": 0.3,
+   "predicted": 0.6542,
+   "predicted_v1": 0.5562,
+   "error": 0.3542,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_Cu",
+   "observed": 0.1,
+   "predicted": 0.0057,
+   "predicted_v1": 0.0046,
+   "error": -0.0943,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_Fe",
+   "observed": 0.2,
+   "predicted": 0.2744,
+   "predicted_v1": 0.2705,
+   "error": 0.0744,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_SiO2",
+   "observed": 17.0,
+   "predicted": 15.9595,
+   "predicted_v1": 16.105,
+   "error": -1.0405,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_CaO",
+   "observed": 16.5,
+   "predicted": 16.9305,
+   "predicted_v1": 17.2151,
+   "error": 0.4305,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_Al2O3",
+   "observed": 21.9,
+   "predicted": 20.669,
+   "predicted_v1": 21.0164,
+   "error": -1.231,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_Li2O",
+   "observed": 16.5,
+   "predicted": 17.0981,
+   "predicted_v1": 16.5252,
+   "error": 0.5981,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_MnO",
+   "observed": 24.2,
+   "predicted": 25.3062,
+   "predicted_v1": 25.7284,
+   "error": 1.1062,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_P2O5",
+   "observed": 0.9,
+   "predicted": 0.4856,
+   "predicted_v1": 0.0001,
+   "error": -0.4144,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "role": "calibration",
+   "quantity": "slag_MgO",
+   "observed": 2.3,
+   "predicted": 2.0881,
+   "predicted_v1": 2.0913,
+   "error": -0.2119,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Li_slagging",
+   "observed": 69.0,
+   "predicted": 88.1043,
+   "predicted_v1": 87.3242,
+   "error": 19.1043,
+   "unit": "% of input"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Mn_to_alloy",
+   "observed": 45.0,
+   "predicted": 0.3178,
+   "predicted_v1": 0.2685,
+   "error": -44.6822,
+   "unit": "% of input"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "alloy_Ni",
+   "observed": 34.4,
+   "predicted": 41.9766,
+   "predicted_v1": 42.0598,
+   "error": 7.5766,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "alloy_Co",
+   "observed": 26.9,
+   "predicted": 31.0391,
+   "predicted_v1": 31.1577,
+   "error": 4.1391,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "alloy_Cu",
+   "observed": 23.8,
+   "predicted": 22.2537,
+   "predicted_v1": 22.2869,
+   "error": -1.5463,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "alloy_Fe",
+   "observed": 8.3,
+   "predicted": 4.3551,
+   "predicted_v1": 4.1353,
+   "error": -3.9449,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "alloy_Mn",
+   "observed": 5.2,
+   "predicted": 0.086,
+   "predicted_v1": 0.0728,
+   "error": -5.114,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "SiO2",
+   "observed": 12.4079,
+   "predicted": 10.6248,
+   "predicted_v1": 10.6127,
+   "error": -1.7832,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "CaO",
+   "observed": 14.1319,
+   "predicted": 16.4275,
+   "predicted_v1": 16.3854,
+   "error": 2.2956,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Al2O3",
+   "observed": 50.0718,
+   "predicted": 43.7461,
+   "predicted_v1": 43.634,
+   "error": -6.3257,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Li",
+   "observed": 3.7,
+   "predicted": 4.3692,
+   "predicted_v1": 4.3194,
+   "error": 0.6692,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Mn_in_slag",
+   "observed": 6.6,
+   "predicted": 11.1669,
+   "predicted_v1": 11.1438,
+   "error": 4.5669,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Co_slag",
+   "observed": 0.1,
+   "predicted": 0.4551,
+   "predicted_v1": 0.4214,
+   "error": 0.3551,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Ni_slag",
+   "observed": 0.1,
+   "predicted": 0.0827,
+   "predicted_v1": 0.0703,
+   "error": -0.0173,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "Cu_slag",
+   "observed": 0.1,
+   "predicted": 0.1087,
+   "predicted_v1": 0.1065,
+   "error": 0.0087,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "role": "blind",
+   "quantity": "F_in_slag",
+   "observed": 0.8,
+   "predicted": 1.2807,
+   "predicted_v1": 1.6523,
+   "error": 0.4807,
+   "unit": "wt%"
+  }
+ ],
+ "summary": [
+  {
+   "group": "Product mass (relative %)",
+   "role": "calibration",
+   "n": 12,
+   "mae": 6.88,
+   "bias": 1.67,
+   "worst": -14.254,
+   "mae_v1": 6.631,
+   "bias_v1": 1.519
+  },
+  {
+   "group": "Product mass (relative %)",
+   "role": "hold-out",
+   "n": 10,
+   "mae": 13.489,
+   "bias": -3.702,
+   "worst": -28.08,
+   "mae_v1": 14.483,
+   "bias_v1": -4.137
+  },
+  {
+   "group": "Major alloy metals Ni, Co, Cu",
+   "role": "calibration",
+   "n": 9,
+   "mae": 0.567,
+   "bias": 0.209,
+   "worst": 2.353,
+   "mae_v1": 0.543,
+   "bias_v1": 0.186
+  },
+  {
+   "group": "Major alloy metals Ni, Co, Cu",
+   "role": "hold-out",
+   "n": 6,
+   "mae": 1.51,
+   "bias": -1.51,
+   "worst": -2.586,
+   "mae_v1": 1.88,
+   "bias_v1": -1.88
+  },
+  {
+   "group": "Alloy Fe, Mn",
+   "role": "calibration",
+   "n": 6,
+   "mae": 1.021,
+   "bias": -0.506,
+   "worst": -3.314,
+   "mae_v1": 1.002,
+   "bias_v1": -0.526
+  },
+  {
+   "group": "Alloy Fe, Mn",
+   "role": "hold-out",
+   "n": 4,
+   "mae": 1.901,
+   "bias": 1.766,
+   "worst": 4.509,
+   "mae_v1": 2.461,
+   "bias_v1": 2.326
+  },
+  {
+   "group": "Major slag oxides",
+   "role": "calibration",
+   "n": 27,
+   "mae": 2.405,
+   "bias": 1.954,
+   "worst": 9.863,
+   "mae_v1": 3.256,
+   "bias_v1": 2.824
+  },
+  {
+   "group": "Major slag oxides",
+   "role": "hold-out",
+   "n": 22,
+   "mae": 4.889,
+   "bias": 2.354,
+   "worst": -13.933,
+   "mae_v1": 5.942,
+   "bias_v1": 3.373
+  },
+  {
+   "group": "Total lithium in slag as Li2O",
+   "role": "calibration",
+   "n": 3,
+   "mae": 0.474,
+   "bias": -0.054,
+   "worst": -0.792,
+   "mae_v1": 0.477,
+   "bias_v1": -0.46
+  },
+  {
+   "group": "Total lithium in slag as Li2O",
+   "role": "hold-out",
+   "n": 2,
+   "mae": 0.556,
+   "bias": 0.556,
+   "worst": 0.834,
+   "mae_v1": 0.54,
+   "bias_v1": 0.54
+  },
+  {
+   "group": "MgO pick-up",
+   "role": "calibration",
+   "n": 3,
+   "mae": 0.944,
+   "bias": -0.372,
+   "worst": -1.761,
+   "mae_v1": 0.864,
+   "bias_v1": -0.293
+  },
+  {
+   "group": "MgO pick-up",
+   "role": "hold-out",
+   "n": 2,
+   "mae": 0.811,
+   "bias": 0.09,
+   "worst": 0.9,
+   "mae_v1": 0.805,
+   "bias_v1": 0.091
+  },
+  {
+   "group": "Ni, Co, Cu lost to slag",
+   "role": "calibration",
+   "n": 27,
+   "mae": 0.218,
+   "bias": -0.035,
+   "worst": 1.014,
+   "mae_v1": 0.25,
+   "bias_v1": -0.031
+  },
+  {
+   "group": "Ni, Co, Cu lost to slag",
+   "role": "hold-out",
+   "n": 24,
+   "mae": 0.251,
+   "bias": -0.243,
+   "worst": -1.124,
+   "mae_v1": 0.263,
+   "bias_v1": -0.258
+  },
+  {
+   "group": "Li to slag, 1600 C (% of input)",
+   "role": "calibration",
+   "n": 3,
+   "mae": 2.216,
+   "bias": 0.435,
+   "worst": 3.098,
+   "mae_v1": 6.796,
+   "bias_v1": -6.796
+  },
+  {
+   "group": "Li to slag, 1600 C (% of input)",
+   "role": "hold-out",
+   "n": 3,
+   "mae": 4.293,
+   "bias": -3.061,
+   "worst": -10.393,
+   "mae_v1": 11.644,
+   "bias_v1": -11.644
+  },
+  {
+   "group": "Li to slag, 1700-1800 C (% of input)",
+   "role": "calibration",
+   "n": 3,
+   "mae": 8.768,
+   "bias": 0.391,
+   "worst": 13.739,
+   "mae_v1": 21.44,
+   "bias_v1": -21.44
+  },
+  {
+   "group": "Li to slag, 1700-1800 C (% of input)",
+   "role": "hold-out",
+   "n": 3,
+   "mae": 2.463,
+   "bias": -2.463,
+   "worst": -3.812,
+   "mae_v1": 25.501,
+   "bias_v1": -25.501
+  },
+  {
+   "group": "Mn to slag (% of input)",
+   "role": "calibration",
+   "n": 3,
+   "mae": 12.938,
+   "bias": -1.413,
+   "worst": 17.287,
+   "mae_v1": 12.954,
+   "bias_v1": -1.021
+  },
+  {
+   "group": "Mn to slag (% of input)",
+   "role": "hold-out",
+   "n": 3,
+   "mae": 21.221,
+   "bias": -10.348,
+   "worst": -31.999,
+   "mae_v1": 21.194,
+   "bias_v1": -10.385
+  }
+ ],
+ "blind_v1": [
+  {
+   "case": "E1",
+   "quantity": "Li_slagging",
+   "observed": 43.94,
+   "predicted_v1": 13.8491,
+   "predicted": 40.3409,
+   "unit": "% of input"
+  },
+  {
+   "case": "E1",
+   "quantity": "CaO",
+   "observed": 33.15,
+   "predicted_v1": 44.4416,
+   "predicted": 40.1538,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "quantity": "Al2O3",
+   "observed": 34.0,
+   "predicted_v1": 46.5429,
+   "predicted": 42.0523,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "quantity": "Li",
+   "observed": 6.2,
+   "predicted_v1": 2.0677,
+   "predicted": 5.4294,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "quantity": "Mn_in_slag",
+   "observed": 0.95,
+   "predicted_v1": 0.2099,
+   "predicted": 0.7595,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "quantity": "Co_slag",
+   "observed": 0.13,
+   "predicted_v1": 0.0014,
+   "predicted": 0.0186,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "quantity": "Ni_slag",
+   "observed": 0.0183,
+   "predicted_v1": 0.0,
+   "predicted": 0.0002,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "quantity": "Cu_slag",
+   "observed": 0.67,
+   "predicted_v1": 0.0067,
+   "predicted": 0.1215,
+   "unit": "wt%"
+  },
+  {
+   "case": "E1",
+   "quantity": "F_in_slag",
+   "observed": 2.07,
+   "predicted_v1": 4.271,
+   "predicted": 2.2316,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "Li_slagging",
+   "observed": 43.94,
+   "predicted_v1": 14.8251,
+   "predicted": 40.1276,
+   "unit": "% of input"
+  },
+  {
+   "case": "E2",
+   "quantity": "CaO",
+   "observed": 34.85,
+   "predicted_v1": 52.8995,
+   "predicted": 48.7801,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "Al2O3",
+   "observed": 33.45,
+   "predicted_v1": 38.7805,
+   "predicted": 35.7606,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "Li",
+   "observed": 5.68,
+   "predicted_v1": 1.8442,
+   "predicted": 4.5927,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "Mn_in_slag",
+   "observed": 0.61,
+   "predicted_v1": 0.2061,
+   "predicted": 0.7091,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "Co_slag",
+   "observed": 0.22,
+   "predicted_v1": 0.0012,
+   "predicted": 0.0175,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "Ni_slag",
+   "observed": 0.0341,
+   "predicted_v1": 0.0,
+   "predicted": 0.0002,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "Cu_slag",
+   "observed": 0.87,
+   "predicted_v1": 0.0062,
+   "predicted": 0.1242,
+   "unit": "wt%"
+  },
+  {
+   "case": "E2",
+   "quantity": "F_in_slag",
+   "observed": 2.18,
+   "predicted_v1": 4.1368,
+   "predicted": 2.2508,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "Li_slagging",
+   "observed": 43.94,
+   "predicted_v1": 15.9354,
+   "predicted": 40.4755,
+   "unit": "% of input"
+  },
+  {
+   "case": "E3",
+   "quantity": "CaO",
+   "observed": 44.55,
+   "predicted_v1": 58.9554,
+   "predicted": 55.105,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "Al2O3",
+   "observed": 28.3,
+   "predicted_v1": 33.2462,
+   "predicted": 31.0749,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "Li",
+   "observed": 4.49,
+   "predicted_v1": 1.6993,
+   "predicted": 4.0255,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "Mn_in_slag",
+   "observed": 0.6,
+   "predicted_v1": 0.204,
+   "predicted": 0.6726,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "Co_slag",
+   "observed": 0.23,
+   "predicted_v1": 0.001,
+   "predicted": 0.0171,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "Ni_slag",
+   "observed": 0.0339,
+   "predicted_v1": 0.0,
+   "predicted": 0.0002,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "Cu_slag",
+   "observed": 0.68,
+   "predicted_v1": 0.0057,
+   "predicted": 0.1236,
+   "unit": "wt%"
+  },
+  {
+   "case": "E3",
+   "quantity": "F_in_slag",
+   "observed": 1.75,
+   "predicted_v1": 3.9764,
+   "predicted": 2.2436,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "Li_slagging",
+   "observed": 40.07,
+   "predicted_v1": 9.9576,
+   "predicted": 31.1037,
+   "unit": "% of input"
+  },
+  {
+   "case": "E4",
+   "quantity": "CaO",
+   "observed": 34.1,
+   "predicted_v1": 45.7918,
+   "predicted": 42.0239,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "Al2O3",
+   "observed": 37.05,
+   "predicted_v1": 47.957,
+   "predicted": 44.0109,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "Li",
+   "observed": 5.56,
+   "predicted_v1": 1.5362,
+   "predicted": 4.393,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "Mn_in_slag",
+   "observed": 0.42,
+   "predicted_v1": 0.0166,
+   "predicted": 0.4627,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "Co_slag",
+   "observed": 0.21,
+   "predicted_v1": 0.0001,
+   "predicted": 0.0225,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "Ni_slag",
+   "observed": 0.0293,
+   "predicted_v1": 0.0,
+   "predicted": 0.0002,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "Cu_slag",
+   "observed": 0.64,
+   "predicted_v1": 0.0013,
+   "predicted": 0.0815,
+   "unit": "wt%"
+  },
+  {
+   "case": "E4",
+   "quantity": "F_in_slag",
+   "observed": 1.91,
+   "predicted_v1": 4.2054,
+   "predicted": 1.7077,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "Li_slagging",
+   "observed": 31.16,
+   "predicted_v1": 11.7762,
+   "predicted": 31.0469,
+   "unit": "% of input"
+  },
+  {
+   "case": "E5",
+   "quantity": "CaO",
+   "observed": 42.1,
+   "predicted_v1": 54.1582,
+   "predicted": 50.6678,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "Al2O3",
+   "observed": 33.6,
+   "predicted_v1": 39.7032,
+   "predicted": 37.1444,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "Li",
+   "observed": 4.23,
+   "predicted_v1": 1.504,
+   "predicted": 3.7008,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "Mn_in_slag",
+   "observed": 0.14,
+   "predicted_v1": 0.0161,
+   "predicted": 0.4497,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "Co_slag",
+   "observed": 0.13,
+   "predicted_v1": 0.0001,
+   "predicted": 0.0221,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "Ni_slag",
+   "observed": 0.0209,
+   "predicted_v1": 0.0,
+   "predicted": 0.0002,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "Cu_slag",
+   "observed": 0.46,
+   "predicted_v1": 0.0013,
+   "predicted": 0.0863,
+   "unit": "wt%"
+  },
+  {
+   "case": "E5",
+   "quantity": "F_in_slag",
+   "observed": 1.51,
+   "predicted_v1": 4.1171,
+   "predicted": 1.7924,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "Li_slagging",
+   "observed": 17.45,
+   "predicted_v1": 13.3341,
+   "predicted": 31.1889,
+   "unit": "% of input"
+  },
+  {
+   "case": "E6",
+   "quantity": "CaO",
+   "observed": 47.11,
+   "predicted_v1": 60.1346,
+   "predicted": 56.9734,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "Al2O3",
+   "observed": 32.6,
+   "predicted_v1": 33.9112,
+   "predicted": 32.1285,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "Li",
+   "observed": 2.55,
+   "predicted_v1": 1.4544,
+   "predicted": 3.2156,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "Mn_in_slag",
+   "observed": 0.08,
+   "predicted_v1": 0.0168,
+   "predicted": 0.4325,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "Co_slag",
+   "observed": 0.06,
+   "predicted_v1": 0.0001,
+   "predicted": 0.0215,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "Ni_slag",
+   "observed": 0.0071,
+   "predicted_v1": 0.0,
+   "predicted": 0.0002,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "Cu_slag",
+   "observed": 0.28,
+   "predicted_v1": 0.0013,
+   "predicted": 0.0901,
+   "unit": "wt%"
+  },
+  {
+   "case": "E6",
+   "quantity": "F_in_slag",
+   "observed": 1.3,
+   "predicted_v1": 3.9813,
+   "predicted": 1.839,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "alloy_kg",
+   "observed": 119.0,
+   "predicted_v1": 121.2367,
+   "predicted": 120.6628,
+   "unit": "kg"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_kg",
+   "observed": 128.0,
+   "predicted_v1": 142.0537,
+   "predicted": 144.4434,
+   "unit": "kg"
+  },
+  {
+   "case": "P3",
+   "quantity": "alloy_Ni",
+   "observed": 69.1,
+   "predicted_v1": 71.1638,
+   "predicted": 71.4534,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "alloy_Co",
+   "observed": 23.2,
+   "predicted_v1": 23.5831,
+   "predicted": 23.5674,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "alloy_Cu",
+   "observed": 3.3,
+   "predicted_v1": 3.4567,
+   "predicted": 3.4719,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "alloy_Fe",
+   "observed": 0.8,
+   "predicted_v1": 0.5054,
+   "predicted": 0.4977,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "alloy_Mn",
+   "observed": 3.4,
+   "predicted_v1": 0.0888,
+   "predicted": 0.0864,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "alloy_P",
+   "observed": 0.2,
+   "predicted_v1": 0.3635,
+   "predicted": 0.1527,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_Ni",
+   "observed": 0.1,
+   "predicted_v1": 0.2068,
+   "predicted": 0.2451,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_Co",
+   "observed": 0.3,
+   "predicted_v1": 0.5562,
+   "predicted": 0.6542,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_Cu",
+   "observed": 0.1,
+   "predicted_v1": 0.0046,
+   "predicted": 0.0057,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_Fe",
+   "observed": 0.2,
+   "predicted_v1": 0.2705,
+   "predicted": 0.2744,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_SiO2",
+   "observed": 17.0,
+   "predicted_v1": 16.105,
+   "predicted": 15.9595,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_CaO",
+   "observed": 16.5,
+   "predicted_v1": 17.2151,
+   "predicted": 16.9305,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_Al2O3",
+   "observed": 21.9,
+   "predicted_v1": 21.0164,
+   "predicted": 20.669,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_Li2O",
+   "observed": 16.5,
+   "predicted_v1": 16.5252,
+   "predicted": 17.0981,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_MnO",
+   "observed": 24.2,
+   "predicted_v1": 25.7284,
+   "predicted": 25.3062,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_P2O5",
+   "observed": 0.9,
+   "predicted_v1": 0.0001,
+   "predicted": 0.4856,
+   "unit": "wt%"
+  },
+  {
+   "case": "P3",
+   "quantity": "slag_MgO",
+   "observed": 2.3,
+   "predicted_v1": 2.0913,
+   "predicted": 2.0881,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "Li_slagging",
+   "observed": 69.0,
+   "predicted_v1": 87.3242,
+   "predicted": 88.1043,
+   "unit": "% of input"
+  },
+  {
+   "case": "L1",
+   "quantity": "Mn_to_alloy",
+   "observed": 45.0,
+   "predicted_v1": 0.2685,
+   "predicted": 0.3178,
+   "unit": "% of input"
+  },
+  {
+   "case": "L1",
+   "quantity": "alloy_Ni",
+   "observed": 34.4,
+   "predicted_v1": 42.0598,
+   "predicted": 41.9766,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "alloy_Co",
+   "observed": 26.9,
+   "predicted_v1": 31.1577,
+   "predicted": 31.0391,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "alloy_Cu",
+   "observed": 23.8,
+   "predicted_v1": 22.2869,
+   "predicted": 22.2537,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "alloy_Fe",
+   "observed": 8.3,
+   "predicted_v1": 4.1353,
+   "predicted": 4.3551,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "alloy_Mn",
+   "observed": 5.2,
+   "predicted_v1": 0.0728,
+   "predicted": 0.086,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "SiO2",
+   "observed": 12.4079,
+   "predicted_v1": 10.6127,
+   "predicted": 10.6248,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "CaO",
+   "observed": 14.1319,
+   "predicted_v1": 16.3854,
+   "predicted": 16.4275,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "Al2O3",
+   "observed": 50.0718,
+   "predicted_v1": 43.634,
+   "predicted": 43.7461,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "Li",
+   "observed": 3.7,
+   "predicted_v1": 4.3194,
+   "predicted": 4.3692,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "Mn_in_slag",
+   "observed": 6.6,
+   "predicted_v1": 11.1438,
+   "predicted": 11.1669,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "Co_slag",
+   "observed": 0.1,
+   "predicted_v1": 0.4214,
+   "predicted": 0.4551,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "Ni_slag",
+   "observed": 0.1,
+   "predicted_v1": 0.0703,
+   "predicted": 0.0827,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "Cu_slag",
+   "observed": 0.1,
+   "predicted_v1": 0.1065,
+   "predicted": 0.1087,
+   "unit": "wt%"
+  },
+  {
+   "case": "L1",
+   "quantity": "F_in_slag",
+   "observed": 0.8,
+   "predicted_v1": 1.6523,
+   "predicted": 1.2807,
+   "unit": "wt%"
+  }
+ ],
+ "film": [
+  {
+   "quantity": "Freeze lining at base case, mm",
+   "observed": 166.0,
+   "predicted": 176.3,
+   "note": "copper face taken as 80 C"
+  },
+  {
+   "quantity": "Film coefficient, extreme case, W/m2K",
+   "observed": 2356.0,
+   "predicted": 2374.0,
+   "note": "mu 0.03 Pa s, k 5 W/mK"
+  },
+  {
+   "quantity": "Hot-face flux, extreme case, kW/m2",
+   "observed": 441.0,
+   "predicted": 444.0,
+   "note": "superheat 187 K"
+  },
+  {
+   "quantity": "Freeze lining, superheat 77 K, mm",
+   "observed": 260.0,
+   "predicted": 273.0,
+   "note": "30 C lower bath"
+  },
+  {
+   "quantity": "Freeze lining, superheat 137 K, mm",
+   "observed": 119.0,
+   "predicted": 127.0,
+   "note": "30 C hotter bath"
+  }
+ ],
+ "mgo": [
+  {
+   "slag": "1-1",
+   "R": 2.8,
+   "observed": 2.5,
+   "predicted": 1.72
+  },
+  {
+   "slag": "1-2",
+   "R": 2.0,
+   "observed": 2.3,
+   "predicted": 2.93
+  },
+  {
+   "slag": "1-3",
+   "R": 3.1,
+   "observed": 1.9,
+   "predicted": 1.7
+  },
+  {
+   "slag": "1-4",
+   "R": 2.9,
+   "observed": 1.1,
+   "predicted": 1.71
+  },
+  {
+   "slag": "1-5",
+   "R": 3.5,
+   "observed": 0.9,
+   "predicted": 1.7
+  },
+  {
+   "slag": "1-6",
+   "R": 4.3,
+   "observed": 1.4,
+   "predicted": 1.7
+  },
+  {
+   "slag": "1-7",
+   "R": 8.8,
+   "observed": 3.9,
+   "predicted": 1.7
+  },
+  {
+   "slag": "2-1",
+   "R": 0.7,
+   "observed": 11.6,
+   "predicted": 11.92
+  },
+  {
+   "slag": "2-2",
+   "R": 1.0,
+   "observed": 13.2,
+   "predicted": 11.62
+  },
+  {
+   "slag": "2-3",
+   "R": 1.1,
+   "observed": 8.7,
+   "predicted": 11.37
+  }
+ ],
+ "mgo_blind": [
+  {
+   "slag": "1-1",
+   "T": 1500,
+   "R": 2.9,
+   "observed": 3.3,
+   "predicted": 1.71
+  },
+  {
+   "slag": "1-2",
+   "T": 1500,
+   "R": 2.2,
+   "observed": 3.0,
+   "predicted": 2.16
+  },
+  {
+   "slag": "1-3",
+   "T": 1650,
+   "R": 9.0,
+   "observed": 1.1,
+   "predicted": 1.7
+  },
+  {
+   "slag": "1-4",
+   "T": 1650,
+   "R": 5.5,
+   "observed": 1.4,
+   "predicted": 1.7
+  },
+  {
+   "slag": "2-1",
+   "T": 1500,
+   "R": 1.2,
+   "observed": 9.0,
+   "predicted": 10.98
+  },
+  {
+   "slag": "2-2",
+   "T": 1500,
+   "R": 1.1,
+   "observed": 15.7,
+   "predicted": 11.37
+  }
+ ],
+ "mn_oxygen": [
+  {
+   "case": "P3",
+   "log_pO2": -9.0,
+   "alloy_Mn": 0.09,
+   "observed_Mn": 3.4,
+   "slag_Co": 0.65,
+   "observed_Co": 0.3
+  },
+  {
+   "case": "P3",
+   "log_pO2": -11.9,
+   "alloy_Mn": 3.89,
+   "observed_Mn": 3.4,
+   "slag_Co": 0.08,
+   "observed_Co": 0.3
+  },
+  {
+   "case": "P3",
+   "log_pO2": -13.1,
+   "alloy_Mn": 4.8,
+   "observed_Mn": 3.4,
+   "slag_Co": 0.02,
+   "observed_Co": 0.3
+  },
+  {
+   "case": "L1",
+   "log_pO2": -9.9,
+   "alloy_Mn": 0.08,
+   "observed_Mn": 5.2,
+   "slag_Co": 0.45,
+   "observed_Co": 0.1
+  },
+  {
+   "case": "L1",
+   "log_pO2": -12.3,
+   "alloy_Mn": 2.92,
+   "observed_Mn": 5.2,
+   "slag_Co": 0.1,
+   "observed_Co": 0.1
+  },
+  {
+   "case": "L1",
+   "log_pO2": -13.5,
+   "alloy_Mn": 4.49,
+   "observed_Mn": 5.2,
+   "slag_Co": 0.04,
+   "observed_Co": 0.1
+  }
+ ],
+ "mgo_blind_mae": 1.61,
+ "notes": [
+  "Feeding time, air ingress and starter pools are not reported in the sources and are assumptions. In the EMC 2021 trials the copper oxide dose per trial is not reported either, so the midpoint of the stated range is used.",
+  "Cases E1 to E6 and P3 were found after revision 1.0.0 was finished. Scored with the 1.0.0 constants they are a true blind test. Four of them (E1, E4, E6, P3) were then used to refit, so for revision 2 only E2, E3 and E5 are outside the fit.",
+  "Case L1 was found after the revision 2 constants were fixed and was not used to change them, so it is a blind test of both revisions. The furnace was gas fired and rotated, the bath oxygen potential was not reported (1e-9 atm assumed), and about 21 kg of charge stayed inside, so product mass is not compared.",
+  "Total lithium in slag is compared as Li2O, including lithium present as LiF. Revision 1.0.0 compared the Li2O species alone.",
+  "Phosphorus partition rests on one heat (P3) and was set by hand. Treat it as a placeholder.",
+  "Holzer et al. (Metals 11, 149) report 76-97% Li removal through the gas in a thin-film inductive reactor. That geometry is not modelled; it bounds the volatile route only."
+ ]
+}

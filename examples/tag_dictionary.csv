@@ -1,0 +1,23 @@
+tag_id,description,unit,basis,location,interval_s,freshness_s,critical,quality_tests
+bath_degC,Slag temperature by dip or pyrometer,degC,actual,furnace slag zone,300,900,yes,range; frozen; probe location
+active_power_kW,Active power at the meter,kW,primary meter,transformer,1,10,yes,meter integral; ramp
+cumulative_kWh,Energy counter,kWh,primary meter,transformer,60,300,no,monotonic
+current_kA,Electrode current,kA,rms or dc,secondary,1,10,no,P/V plausibility
+dry_feed_kg_h,Dry black mass rate,kg/h,dry,weigh feeder,10,60,yes,bin change; tare; moisture basis
+flux_kg_h,Flux rate,kg/h,as fed,weigh feeder,10,60,no,bin change
+reductant_kg_h,Added carbon rate,kg/h,dry,weigh feeder,10,60,no,bin change
+o2_Nm3_h,Lance oxygen,Nm3/h,273.15 K 101325 Pa,lance skid,5,30,yes,valve against flow
+furnace_pressure_Pa_g,Freeboard pressure,Pa_g,gauge,roof,1,10,yes,sign; blocked tapping
+CO_dry_pct,CO in raw gas,pct_dry,dry,uptake,10,120,yes,sum of fractions; lag; leak
+CO2_dry_pct,CO2 in raw gas,pct_dry,dry,uptake,10,120,no,sum of fractions
+O2_dry_pct,O2 in raw gas,pct_dry,dry,uptake,10,120,yes,air ingress
+gas_Nm3_h,Raw gas flow,Nm3/h,wet normal,duct,10,120,no,density correction
+filter_dp_Pa,Baghouse pressure drop,Pa_g,gauge,baghouse,10,60,no,stuck value
+cooling_kg_s,Cooling-water flow,kg/s,actual,each circuit,5,30,yes,pump state; flow against dT
+shell_degC,Shell temperature,degC,actual,slag zone,30,300,yes,neighbour comparison
+metal_tap_kg,Alloy tapped,kg,net,ladle scale,event,event,no,heel change; tare
+slag_tap_kg,Slag tapped,kg,net,pot scale,event,event,no,heel change; tare
+dust_kg,Dust collected,kg,as collected,dust silo,3600,7200,no,moisture
+slag_CoO_wt_pct,CoO in tapped slag,wt_pct,dry,laboratory,event,event,no,release time; detection limit
+tap_active,Tap in progress,bool,-,taphole,1,5,yes,source authority
+read_only_heartbeat,Historian heartbeat,bool,-,OT boundary,5,30,yes,loss clears proposals

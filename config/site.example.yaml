@@ -1,0 +1,27 @@
+# Site configuration template.  Every entry: value, unit, source, revision, validity, quality, approval.
+# Values below are software fixtures.  "approval: none" disables use outside simulation.
+schema: 1
+site: { id: Industry-X, timezone_display: Asia/Kolkata, storage: UTC, currency: INR }
+furnace:
+  type:            { value: dc_arc, unit: "-", source: fixture, revision: 0, validity: simulation, quality: assumed, approval: none }
+  bath_diameter:   { value: 1.8, unit: m, source: fixture, revision: 0, validity: simulation, quality: assumed, approval: none }
+  inside_height:   { value: 1.9, unit: m, source: fixture, revision: 0, validity: simulation, quality: assumed, approval: none }
+  volume_depth:    { value: cylindrical, unit: "-", source: replace with calibrated strapping table, revision: 0, validity: simulation, quality: assumed, approval: none }
+  power_limit:     { value: 2500, unit: kW, source: fixture, revision: 0, validity: simulation, quality: assumed, approval: none }
+  power_ramp:      { value: 125, unit: kW/10min, source: fixture, revision: 0, validity: simulation, quality: assumed, approval: none }
+  tap_schedule:    { value: { alloy_h: 4, slag_h: 2 }, unit: h, source: fixture, revision: 0, validity: simulation, quality: assumed, approval: none }
+  heel:            { value: { alloy_kg: 1800, slag_kg: 500 }, unit: kg, source: fixture, revision: 0, validity: simulation, quality: assumed, approval: none }
+limits:            # a limit missing or unapproved at site must disable the affected advice
+  bath_max:        { value: null, unit: degC, source: site process owner, approval: required }
+  slag_superheat_min: { value: null, unit: K, source: site process owner, approval: required }
+  roof_hot_face_max:  { value: null, unit: degC, source: refractory supplier, approval: required }
+  offgas_max:      { value: null, unit: Nm3/h, source: gas-train designer, approval: required }
+  charge_moisture_max: { value: null, unit: "% wet basis", source: site safety owner, approval: required }
+feed_specification: { source: site, approval: required, elements: [Ni, Co, Mn, Li, Cu, Al, Fe, C, F, P, S, Cl], moisture_basis: wet }
+sampling:          { slag_tap_assay_delay_min: 45, bath_temperature_interval_min: 5, source: fixture, approval: none }
+analyzers:         { location: after post-combustion or raw duct?, basis: dry, lag_s: 90, air_dilution_corrected: false, source: to be confirmed, approval: required }
+historian:         { enabled: false, mode: read_only, tags: examples/tag_dictionary.csv }
+permit:            { reference_o2_pct: null, basis: dry, source: consent conditions, approval: required }
+contracts:         { alloy_payables: scenario input, lithium_route: slag, price_date: null, approval: required }
+grid_factor:       { value: 0.71, unit: kgCO2/kWh, source: illustrative scenario input, approval: none }
+tariff:            { value: 8.0, unit: INR/kWh, source: illustrative scenario input, approval: none }
